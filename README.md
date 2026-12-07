@@ -39,3 +39,5 @@ YohanWadia.github.io
  
  
 **See important.txt the format is maintained**
+
+also the .jekyll and .well-known were added for EduGo applinks to work with our android app that needed to open via teams
