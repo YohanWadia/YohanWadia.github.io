@@ -7,6 +7,7 @@
       "namespace": "android_app",
       "package_name": "com.example.nfc_attendance",
       "sha256_cert_fingerprints": [
+        "89:CA:5F:30:10:32:86:BB:BD:5C:3A:62:E0:5B:CF:C3:89:F3:34:26:39:73:D8:55:9E:2A:1F:6B:EB:87:02:A1",
         "CC:45:3E:A0:11:71:E4:87:C8:C5:0E:19:9B:7D:B4:89:62:24:3F:CE:D4:BC:90:EF:2D:7E:83:E2:C3:E1:03:FC"
       ]
     }
